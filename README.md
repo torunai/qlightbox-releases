@@ -1,6 +1,6 @@
 # QLightBox Releases
 
-Public release binaries and update manifests for [QLightBox](https://github.com/torunai/qlightbox-sync).
+Release binaries and update manifests for QLightBox.
 
 QLightBox syncs WLED-powered LED strips with your games in real time — blinkers, brakes, flags, and more light up as you play.
 
@@ -26,8 +26,3 @@ Grab the latest release from the [Releases](https://github.com/torunai/qlightbox
 ## Auto-updates
 
 The app checks this repo for updates via `latest.json` attached to each release. Updates are signed and verified before installation.
-
-## Links
-
-- Source: [torunai/qlightbox-sync](https://github.com/torunai/qlightbox-sync) (private)
-- Issues & feedback: [qlightbox-sync/issues](https://github.com/torunai/qlightbox-sync/issues)
